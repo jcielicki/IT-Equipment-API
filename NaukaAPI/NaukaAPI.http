@@ -1,0 +1,6 @@
+@NaukaAPI_HostAddress = http://localhost:5163
+
+GET {{NaukaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
